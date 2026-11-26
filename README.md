@@ -3,7 +3,9 @@ k.daniil2506@gmail.com | [GitHub](https://github.com/rvfw) | [Kwork](https://kwo
 ---
 
 ## 🎯 Обо мне
-Backend-разработчик с **5+ годами** опыта в программировании. Специализируюсь на создании **микросервисных архитектур** и **высоконагруженных систем** на .NET. 
+.NET Backend-разработчик IT-компании **Контур** с июня 2026г.
+
+В свободное время занимаюсь созданием **микросервисных архитектур** и **высоконагруженных систем** на SpringBoot и .NET. 
 Имею опыт **фриланс-разработки** (Unity C#, игры для Яндекс.Игр и Google Play) и участвовал в **спортивном программировании** (Технокубок, Rucode, Codeforces).
 
 ---
@@ -11,7 +13,7 @@ Backend-разработчик с **5+ годами** опыта в програ
 ## 🚀 Pet-проекты
 
 ### 🎁 **Secret Santa Backend API**
-*ASP.NET Core 10, PostgreSQL, Redis, SignalR, Zipkin, SignalR, Docker, Nginx | Ноябрь 2025*
+*ASP.NET Core 10, PostgreSQL, Redis, SignalR, Zipkin, SignalR, Docker, Nginx, React | Ноябрь 2025*
 
 **🔗 [Код проекта](https://github.com/ice-rider/secret-santa-II) | [Документация бэкенда](https://github.com/ice-rider/secret-santa-II/tree/development/SecretSantaServer/README.md)**
 
@@ -27,7 +29,7 @@ Backend-разработчик с **5+ годами** опыта в програ
 *Unity C#, Яндекс.Игры, Google Play | 2024-2025*
 
 - Разработал **20+ игр** для платформ Яндекс.Игры и Google Play
-- Настроил библиотеку Яндекс Игр для интеграции на платформу
+- Настраивал библиотеку Яндекс Игр для интеграции на платформу
 - Реализовал **монетизацию** через рекламу и внутриигровые покупки
 
 ---
@@ -36,19 +38,23 @@ Backend-разработчик с **5+ годами** опыта в програ
 ## 🛠 Технологический стек
 
 **Backend:**  
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-10-512BD4?logo=.net) ![C#](https://img.shields.io/badge/C%23-12-239120?logo=c-sharp)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-C%23-512BD4?logo=.net)
+![Spring Boot](https://img.shields.io/badge/SpringBoot-Java-green?logo=spring-boot)
 
-**Базы данных:**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql) ![Redis](https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis) ![MongoDB](https://img.shields.io/badge/MongoDB-NoSQL-DC382D?logo=mongodb)  
+**Databases:**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-SQL-4169E1?logo=postgresql) ![Redis](https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis) ![MongoDB](https://img.shields.io/badge/MongoDB-NoSQL-green?logo=mongodb)  
 
 **Real-time & Messaging:**  
-![SignalR](https://img.shields.io/badge/SignalR-WebSocket-FF6D01?logo=signalr) ![Kafka](https://img.shields.io/badge/Kafka-Event_Streaming-231F20?logo=apachekafka)
+ ![Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka) ![WebSocket](https://img.shields.io/badge/WebSocket-FF6D01) ![SSE](https://img.shields.io/badge/SSE-yellow)
 
-**Инфраструктура:**  
-![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker) ![Nginx](https://img.shields.io/badge/Nginx-Proxy-009639?logo=nginx) ![Linux](https://img.shields.io/badge/Linux-OS-FCC624?logo=linux)
+**Infrastructure:**  
+![Docker](https://img.shields.io/badge/Docker-grey?logo=docker) ![Nginx](https://img.shields.io/badge/Nginx-grey?logo=nginx) ![Linux](https://img.shields.io/badge/Linux-grey?logo=linux)
 
-**Тестирование & DevOps:**  
-![nUnit/xUnit](https://img.shields.io/badge/xUnit-Testing-5C2D91?logo=xunit) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI/CD-2088FF?logo=github-actions) ![Postman](https://img.shields.io/badge/Postman-API_Testing-FF6C37?logo=postman)
+**Frontend:**  
+![React](https://img.shields.io/badge/React-grey?logo=react)
+
+**Testing & DevOps:**  
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI/CD-2088FF?logo=github-actions) ![Postman](https://img.shields.io/badge/Postman-API_Testing-FF6C37?logo=postman) ![nUnit/xUnit](https://img.shields.io/badge/xUnit/nUnit-5C2D91) 
 
 ---
 
